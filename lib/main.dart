@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 import 'theme.dart';                 // Theme ที่ Export จาก Material Theme Builder
 import 'screens/home_screen.dart';   // หน้า Home ของแอป
 
+// ในคลาส MyApp ให้กำหนด home: const HomeScreen()
 void main() {
   // จุดเริ่มต้นของโปรแกรม Flutter
   runApp(const MyApp());
