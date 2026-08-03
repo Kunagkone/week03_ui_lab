@@ -33,7 +33,7 @@ class MyApp extends StatelessWidget {
     return MaterialApp(
 
       // ชื่อแอปพลิเคชัน
-      title: 'Green Market App',
+      title: '"Dev by คุณากร มะซอ 67030037',
 
       // ซ่อนแถบ DEBUG ที่มุมขวาบน
       debugShowCheckedModeBanner: false,
